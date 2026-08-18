@@ -1,0 +1,6 @@
+{
+  "name": "AI Customer Lead Dashboard",
+  "description": "Full-stack customer and lead management dashboard with PostgreSQL schema, REST API, search, CRUD operations, and Gemini AI-powered lead summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
